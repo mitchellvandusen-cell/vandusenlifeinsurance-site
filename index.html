@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitch Van Dusen | Texas Life Insurance Advisor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; color: #333; background-color: #f8f9fa; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('https://images.unsplash.com/photo-1519904981063-b0cf448d479e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1500&q=80') center/cover no-repeat;
+            color: white; padding: 140px 0; position: relative;
+        }
+        .hero::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 120px; background: linear-gradient(transparent, #f8f9fa); }
+        .navbar { background-color: rgba(13,71,161,0.95); backdrop-filter: blur(10px); }
+        .nav-link { color: rgba(255,255,255,0.9) !important; transition: color 0.3s; }
+        .nav-link:hover { color: white !important; }
+        .btn-primary { background-color: #1976d2; border: none; padding: 14px 32px; font-size: 1.2rem; border-radius: 50px; box-shadow: 0 4px 20px rgba(25,118,210,0.4); transition: all 0.3s; }
+        .btn-primary:hover { transform: translateY(-4px); box-shadow: 0 8px 25px rgba(25,118,210,0.6); }
+        .section { padding: 100px 0; }
+        .section-bg-light { background: linear-gradient(#f8f9fa, #ffffff); }
+        .about-photo { border-radius: 24px; box-shadow: 0 12px 40px rgba(0,0,0,0.15); transition: transform 0.4s ease; margin: 20px auto; max-width: 100%; display: block; }
+        .about-photo:hover { transform: scale(1.04); }
+        .carrier-logo { height: 72px; object-fit: contain; margin: 24px; filter: brightness(0.92); transition: all 0.4s; opacity: 0.85; }
+        .carrier-logo:hover { transform: translateY(-8px) scale(1.1); opacity: 1; filter: brightness(1); }
+        .testimonial-card { background: white; border-radius: 24px; padding: 36px; margin: 24px 0; box-shadow: 0 12px 40px rgba(0,0,0,0.1); transition: transform 0.4s ease; }
+        .testimonial-card:hover { transform: translateY(-12px); }
+        .booking-widget { width: 100%; min-height: 900px; border: none; border-radius: 24px; overflow: hidden; box-shadow: 0 15px 50px rgba(0,0,0,0.2); }
+        footer { background: linear-gradient(#0d47a1, #0b3d91); color: white; padding: 60px 0; }
+        .scroll-link { cursor: pointer; }
+        @media (max-width: 768px) {
+            .hero { padding: 100px 0; }
+            .section { padding: 70px 0; }
+            .about-photo { margin: 16px auto; }
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#">Mitch Van Dusen</a>
+        <div class="ms-auto d-flex gap-4 flex-wrap justify-content-center">
+            <a href="#about" class="nav-link scroll-link">About</a>
+            <a href="#carriers" class="nav-link scroll-link">Carriers</a>
+            <a href="#testimonials" class="nav-link scroll-link">Reviews</a>
+            <a href="#schedule" class="nav-link scroll-link">Book Now</a>
+        </div>
+    </div>
+</nav>
+<section class="hero text-center">
+    <div class="container position-relative">
+        <img src="https://i.imgur.com/0v2p9mI.jpeg" alt="Mitch Van Dusen with family" class="rounded-circle mb-4" width="220" style="border: 8px solid rgba(255,255,255,0.3); box-shadow: 0 12px 40px rgba(0,0,0,0.5);">
+        <h1 class="display-4 fw-bold">Mitch Van Dusen</h1>
+        <p class="lead mb-4">Independent Life Insurance Advisor Serving Texas Families</p>
+        <p class="fs-4 mb-5">Helping Texans protect what matters most with personalized, no-pressure guidance.</p>
+        <a href="tel:346-531-5256" class="btn btn-primary btn-lg me-4">Call 346-531-5256</a>
+        <a href="#schedule" class="btn btn-outline-light btn-lg scroll-link">Schedule Free Consultation</a>
+    </div>
+</section>
+<section id="about" class="section">
+    <div class="container">
+        <h2 class="text-center mb-5 display-5">About Me</h2>
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6 text-center">
+                <img src="https://i.imgur.com/0v2p9mI.jpeg" alt="Mitch with wife Madasyn and our two children" class="img-fluid about-photo">
+                <img src="https://i.imgur.com/5L9p9kD.jpeg" alt="Mitch and Madasyn enjoying time together" class="img-fluid about-photo">
+                <img src="https://i.imgur.com/8p9kL2m.jpeg" alt="Mitch smiling, casual portrait" class="img-fluid about-photo">
+            </div>
+            <div class="col-lg-6">
+                <p class="lead fs-4">Hi, I'm Mitch Van Dusen, a 30-year-old husband and father dedicated to helping Texas families secure their financial future through life insurance.</p>
+                <p>I moved to Texas in 2020 with my wife Madasyn and have since fallen in love with calling this great state home. We're raising our two young children here, a spirited 3-year-old and an energetic 1-year-old, and that personal experience drives everything I do professionally.</p>
+                <p>Having two little ones of my own has given me a deep understanding of just how important it is to protect the people you love most. For the past 5 years, I've made it my mission to guide clients through the process with care, detail, and a true client-first approach. I take the time to listen, educate, and find solutions that fit each family's unique needs and budget. I never push, I always support.</p>
+                <p>When I'm not working with clients, you'll likely find me on the ice. I'm a passionate hockey player and proud goalie. The teamwork, focus, and resilience required in the net translate directly to how I serve my clients. I'm always ready, always protecting what matters.</p>
+                <p>I'd love the opportunity to earn your trust and help protect your family's tomorrow. Feel free to reach out anytime.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="carriers" class="section section-bg-light text-center">
+    <div class="container">
+        <h2 class="mb-5 display-5">Top-Rated Carriers I Work With</h2>
+        <div class="d-flex flex-wrap justify-content-center align-items-center">
+            <img src="https://epnkc.com/wp-content/uploads/2022/08/Americologo_red_289.png" alt="Americo" class="carrier-logo">
+            <img src="https://design.mutualofomaha.com/_nuxt/img/logo-standard-positive.cd2de4f.svg" alt="Mutual of Omaha" class="carrier-logo">
+            <img src="https://www.foresters.com/assets/images/foresters-logo.png" alt="Foresters Financial" class="carrier-logo">
+            <img src="https://1000logos.net/wp-content/uploads/2020/09/Transamerica-Logo.png" alt="Transamerica" class="carrier-logo">
+            <img src="https://logos-world.net/wp-content/uploads/2021/12/Aetna-Logo.jpg" alt="Aetna" class="carrier-logo">
+            <img src="https://caldwell-insurance.com/wp-content/uploads/2021/05/banner_life_logo.png" alt="Banner Life" class="carrier-logo">
+            <img src="https://ddw3p1oh0ex89.cloudfront.net/assets/b/65f65d538463fbb71c4caad135eccc8a93d5900f9e5b2e351ced3c48291d04a0/static/img/logo-opengraph.png" alt="Ladder" class="carrier-logo">
+            <img src="https://cdn.prod.website-files.com/5cd06573f0a28dce76ef883f/5d1389d2decfccdd3cae4c7a_logo-royal-neighbors.png" alt="Royal Neighbors" class="carrier-logo">
+        </div>
+        <p class="mt-4 text-muted fs-5">...and more trusted carriers</p>
+    </div>
+</section>
+<section id="testimonials" class="section">
+    <div class="container">
+        <h2 class="text-center mb-5 display-5">Trusted by Texas Families</h2>
+        <p class="text-center lead mb-5">Over 400 five-star reviews from clients across Texas</p>
+        <div class="row g-5 justify-content-center">
+            <div class="col-lg-6">
+                <div class="testimonial-card">
+                    <p class="fs-3 text-primary">★★★★★</p>
+                    <p class="fs-5">"Mitch made the process simple and stress-free. Highly recommend!"</p>
+                    <p class="fw-bold">Sarah T., Houston, TX</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="testimonial-card">
+                    <p class="fs-3 text-primary">★★★★★</p>
+                    <p class="fs-5">"Professional, honest, and truly cared about my family's needs."</p>
+                    <p class="fw-bold">Robert G., Dallas, TX</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="testimonial-card">
+                    <p class="fs-3 text-primary">★★★★★</p>
+                    <p class="fs-5">"Best decision I made. Great rates and excellent service."</p>
+                    <p class="fw-bold">Linda M., Austin, TX</p>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="testimonial-card">
+                    <p class="fs-3 text-primary">★★★★★</p>
+                    <p class="fs-5">"As a young father himself, Mitch really understood our concerns."</p>
+                    <p class="fw-bold">Mike R., San Antonio, TX</p>
+                </div>
+            </div>
+        </div>
+        <p class="text-center mt-5 text-muted">Sample reviews. Full testimonials available upon request.</p>
+    </div>
+</section>
+<section id="schedule" class="section section-bg-light text-center">
+    <div class="container">
+        <h2 class="mb-5 display-5">Schedule a Free, No-Obligation Consultation</h2>
+        <div class="mx-auto" style="max-width: 1100px;">
+            <iframe src="https://api.leadconnectorhq.com/widget/booking/S4knucFaXO769HDFlRtv" class="booking-widget" scrolling="no" id="S4knucFaXO769HDFlRtv_1767732348431"></iframe>
+        </div>
+        <script src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script>
+        <p class="mt-5 fs-4">Or call/text me directly: <strong>346-531-5256</strong></p>
+    </div>
+</section>
+<footer class="text-center">
+    <div class="container">
+        <p class="fs-5">Licensed Independent Life Insurance Agent in Texas</p>
+        <p>Not affiliated with listed carriers. For informational purposes only.</p>
+        <p class="mb-0">© 2026 Mitch Van Dusen</p>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    document.querySelectorAll('.scroll-link').forEach(link => {
+        link.addEventListener('click', e => {
+            e.preventDefault();
+            document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+        });
+    });
+</script>
+</body>
+</html>
