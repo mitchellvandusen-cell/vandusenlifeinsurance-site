@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Center | Van Dusen Life Insurance</title>
+    <meta name="description" content="Free educational resources about life insurance. Learn about term vs whole life, how much coverage you need, and more.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="index.html">
+            <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent);"></i>
+            <span class="brand-font">Van Dusen Life Insurance</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="services.html"><i class="fa-solid fa-list"></i> All Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html#term-life"><i class="fa-solid fa-clock"></i> Term Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#whole-life"><i class="fa-solid fa-infinity"></i> Whole Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#iul"><i class="fa-solid fa-chart-line"></i> Indexed Universal Life</a></li>
+                        <li><a class="dropdown-item" href="services.html#final-expense"><i class="fa-solid fa-heart"></i> Final Expense</a></li>
+                        <li><a class="dropdown-item" href="services.html#mortgage-protection"><i class="fa-solid fa-house-chimney"></i> Mortgage Protection</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="resources.html" role="button" data-bs-toggle="dropdown">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="resources.html"><i class="fa-solid fa-book-open"></i> Learning Center</a></li>
+                        <li><a class="dropdown-item" href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="booking.html" class="btn btn-primary rounded-pill px-4 btn-sm"><i class="fa-regular fa-calendar me-1"></i> Book Consultation</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active">Learning Center</li>
+            </ol>
+        </nav>
+        <h1 class="display-4 fw-bold text-white">Learning Center</h1>
+        <p class="lead" style="color: var(--text-muted); max-width: 600px;">Free educational resources to help you make informed decisions about life insurance and financial protection.</p>
+    </div>
+</section>
+
+<!-- Featured Guides -->
+<section class="section">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-label">Featured Guides</span>
+            <h2 class="section-title text-white">Life Insurance Essentials</h2>
+            <p class="section-subtitle mx-auto">Start here if you're new to life insurance or want a refresher on the fundamentals.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+                <div class="resource-card">
+                    <span class="tag">Beginner</span>
+                    <h5 class="text-white mb-2">Life Insurance 101: The Complete Beginner's Guide</h5>
+                    <p class="text-muted small mb-3">Everything you need to know about life insurance — what it is, how it works, and why virtually every family needs it.</p>
+                    <div class="glass-panel-sm p-3 mt-auto">
+                        <h6 class="text-white mb-2" style="font-size: 0.9rem;">Key Takeaways:</h6>
+                        <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                            <li>Life insurance pays a death benefit to your beneficiaries</li>
+                            <li>There are two main categories: term and permanent</li>
+                            <li>Premiums are based on age, health, and coverage amount</li>
+                            <li>The younger you start, the less you pay</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+                <div class="resource-card">
+                    <span class="tag">Comparison</span>
+                    <h5 class="text-white mb-2">Term vs. Whole Life: Which is Right for You?</h5>
+                    <p class="text-muted small mb-3">A side-by-side comparison of the two most popular types of life insurance to help you decide which fits your needs.</p>
+                    <div class="glass-panel-sm p-3 mt-auto">
+                        <h6 class="text-white mb-2" style="font-size: 0.9rem;">Key Takeaways:</h6>
+                        <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                            <li>Term is affordable and great for temporary needs</li>
+                            <li>Whole life provides lifelong coverage with cash value</li>
+                            <li>Many families benefit from a combination of both</li>
+                            <li>Your budget and goals determine the best choice</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
+                <div class="resource-card">
+                    <span class="tag">Planning</span>
+                    <h5 class="text-white mb-2">How Much Life Insurance Do You Actually Need?</h5>
+                    <p class="text-muted small mb-3">Learn the formulas and considerations that go into calculating the right amount of coverage for your family.</p>
+                    <div class="glass-panel-sm p-3 mt-auto">
+                        <h6 class="text-white mb-2" style="font-size: 0.9rem;">Key Takeaways:</h6>
+                        <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                            <li>Consider income replacement for 10-15 years</li>
+                            <li>Factor in debts, mortgage, and education costs</li>
+                            <li>Subtract existing savings and employer coverage</li>
+                            <li>Review and adjust as your life changes</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Life Stage Guides -->
+<section class="section section-dark">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-label">Life Stage Guides</span>
+            <h2 class="section-title text-white">Insurance at Every Stage of Life</h2>
+            <p class="section-subtitle mx-auto">Your insurance needs change as your life evolves. Here's what to consider at each stage.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-6 reveal reveal-delay-1">
+                <div class="resource-card">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div style="width:48px;height:48px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary-accent);font-size:1.25rem;">
+                            <i class="fa-solid fa-user-graduate"></i>
+                        </div>
+                        <h5 class="text-white mb-0">Young Adults (18-30)</h5>
+                    </div>
+                    <p class="text-muted small mb-3">Even without dependents, starting early locks in the lowest rates. If you have student loans with a co-signer, life insurance protects them from inheriting that debt.</p>
+                    <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                        <li>Lock in low premiums while you're young and healthy</li>
+                        <li>Protect co-signers on student loans or car loans</li>
+                        <li>Build cash value early with a whole life policy</li>
+                        <li>Consider employer-provided coverage as a starting point</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 reveal reveal-delay-2">
+                <div class="resource-card">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div style="width:48px;height:48px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary-accent);font-size:1.25rem;">
+                            <i class="fa-solid fa-people-roof"></i>
+                        </div>
+                        <h5 class="text-white mb-0">Growing Families (30-45)</h5>
+                    </div>
+                    <p class="text-muted small mb-3">This is when life insurance becomes critical. With a mortgage, children, and a household depending on your income, coverage is essential.</p>
+                    <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                        <li>10-15x your annual income is a good starting point</li>
+                        <li>Cover your mortgage and your children's education</li>
+                        <li>Both spouses should be covered — even stay-at-home parents</li>
+                        <li>Consider a combination of term and permanent coverage</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 reveal reveal-delay-3">
+                <div class="resource-card">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div style="width:48px;height:48px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary-accent);font-size:1.25rem;">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <h5 class="text-white mb-0">Mid-Career (45-55)</h5>
+                    </div>
+                    <p class="text-muted small mb-3">As your earning power peaks, it's time to review your coverage and consider wealth-building strategies alongside protection.</p>
+                    <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                        <li>Review and potentially increase your coverage</li>
+                        <li>Consider converting term policies before they expire</li>
+                        <li>Explore IUL for supplemental retirement income</li>
+                        <li>Begin estate planning conversations</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-md-6 reveal reveal-delay-4">
+                <div class="resource-card">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div style="width:48px;height:48px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;color:var(--primary-accent);font-size:1.25rem;">
+                            <i class="fa-solid fa-umbrella-beach"></i>
+                        </div>
+                        <h5 class="text-white mb-0">Pre-Retirement & Beyond (55+)</h5>
+                    </div>
+                    <p class="text-muted small mb-3">Focus shifts to final expenses, legacy planning, and ensuring your retirement income is secure for you and your spouse.</p>
+                    <ul class="text-muted small mb-0" style="padding-left: 1.2rem;">
+                        <li>Final expense coverage ensures no burden on your family</li>
+                        <li>Annuities can provide guaranteed retirement income</li>
+                        <li>Use life insurance for wealth transfer and estate planning</li>
+                        <li>Review beneficiary designations regularly</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Quick Reference: Insurance Glossary -->
+<section class="section">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-label">Reference</span>
+            <h2 class="section-title text-white">Insurance Terms Simplified</h2>
+            <p class="section-subtitle mx-auto">Common terms you'll encounter, explained in plain English.</p>
+        </div>
+        <div class="row g-3 reveal">
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Beneficiary</h6>
+                    <p class="text-muted small mb-0">The person or people who receive the death benefit when you pass away.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Premium</h6>
+                    <p class="text-muted small mb-0">The amount you pay (monthly or annually) to keep your insurance policy active.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Death Benefit</h6>
+                    <p class="text-muted small mb-0">The amount paid to your beneficiaries when you pass away. Usually tax-free.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Cash Value</h6>
+                    <p class="text-muted small mb-0">A savings component in permanent policies that grows over time and can be accessed.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Underwriting</h6>
+                    <p class="text-muted small mb-0">The process insurers use to assess your risk and determine your premium rate.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Rider</h6>
+                    <p class="text-muted small mb-0">An optional add-on to your policy that provides additional benefits or coverage.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Free Look Period</h6>
+                    <p class="text-muted small mb-0">A window (usually 10-30 days) where you can cancel a new policy for a full refund.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Convertible</h6>
+                    <p class="text-muted small mb-0">A term policy feature that lets you convert to permanent coverage without a new exam.</p>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="glass-panel-sm p-3">
+                    <h6 class="text-white mb-1">Annuity</h6>
+                    <p class="text-muted small mb-0">A financial product that provides guaranteed periodic payments, often used for retirement.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="section section-dark">
+    <div class="container">
+        <div class="glass-panel p-5 text-center reveal">
+            <i class="fa-solid fa-book-open mb-3" style="font-size: 2.5rem; color: var(--primary-accent);"></i>
+            <h2 class="text-white mb-3">Have More Questions?</h2>
+            <p class="text-muted mb-4 mx-auto" style="max-width: 600px;">Reading is great, but nothing beats a real conversation. Schedule a free call and I'll answer all your questions personally.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="booking.html" class="btn btn-primary btn-lg rounded-pill px-5">
+                    <i class="fa-regular fa-calendar me-2"></i>Book a Free Call
+                </a>
+                <a href="faq.html" class="btn btn-outline-light btn-lg rounded-pill px-5">
+                    <i class="fa-solid fa-circle-question me-2"></i>View FAQ
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent); font-size: 1.5rem;"></i>
+                    <span class="footer-brand brand-font">Van Dusen Life Insurance</span>
+                </div>
+                <p class="small">Providing honest, personalized life insurance solutions for families across multiple states. Your family's protection is our priority.</p>
+                <div class="mt-3">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html">Book a Call</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-3">
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="services.html#term-life">Term Life Insurance</a></li>
+                    <li><a href="services.html#whole-life">Whole Life Insurance</a></li>
+                    <li><a href="services.html#iul">Indexed Universal Life</a></li>
+                    <li><a href="services.html#final-expense">Final Expense</a></li>
+                    <li><a href="services.html#mortgage-protection">Mortgage Protection</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3">
+                <h5>Resources</h5>
+                <ul>
+                    <li><a href="resources.html">Learning Center</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+                <h5 class="mt-4">Contact</h5>
+                <ul>
+                    <li><a href="mailto:mitch@vandusenlifeinsurance.com"><i class="fa-solid fa-envelope me-2"></i>mitch@vandusenlifeinsurance.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center">
+            <p class="small mb-0">&copy; 2026 Van Dusen Life Insurance. All rights reserved.</p>
+            <p class="small mb-0">Licensed life insurance advisor</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

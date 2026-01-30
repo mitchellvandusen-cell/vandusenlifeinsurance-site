@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions | Van Dusen Life Insurance</title>
+    <meta name="description" content="Find answers to common life insurance questions. Learn about coverage types, costs, the application process, and more.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="index.html">
+            <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent);"></i>
+            <span class="brand-font">Van Dusen Life Insurance</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="services.html"><i class="fa-solid fa-list"></i> All Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html#term-life"><i class="fa-solid fa-clock"></i> Term Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#whole-life"><i class="fa-solid fa-infinity"></i> Whole Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#iul"><i class="fa-solid fa-chart-line"></i> Indexed Universal Life</a></li>
+                        <li><a class="dropdown-item" href="services.html#final-expense"><i class="fa-solid fa-heart"></i> Final Expense</a></li>
+                        <li><a class="dropdown-item" href="services.html#mortgage-protection"><i class="fa-solid fa-house-chimney"></i> Mortgage Protection</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="resources.html" role="button" data-bs-toggle="dropdown">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="resources.html"><i class="fa-solid fa-book-open"></i> Learning Center</a></li>
+                        <li><a class="dropdown-item" href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="booking.html" class="btn btn-primary rounded-pill px-4 btn-sm"><i class="fa-regular fa-calendar me-1"></i> Book Consultation</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item"><a href="resources.html">Resources</a></li>
+                <li class="breadcrumb-item active">FAQ</li>
+            </ol>
+        </nav>
+        <h1 class="display-4 fw-bold text-white">Frequently Asked Questions</h1>
+        <p class="lead" style="color: var(--text-muted); max-width: 600px;">Get clear, straightforward answers to the most common questions about life insurance.</p>
+    </div>
+</section>
+
+<!-- FAQ Sections -->
+<section class="section">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Main FAQ Content -->
+            <div class="col-lg-8">
+
+                <!-- General Questions -->
+                <div class="mb-5 reveal">
+                    <h3 class="text-white mb-4"><i class="fa-solid fa-circle-question me-2" style="color: var(--primary-accent);"></i>General Questions</h3>
+                    <div class="accordion" id="faqGeneral">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gen1">
+                                    Why do I need life insurance?
+                                </button>
+                            </h2>
+                            <div id="gen1" class="accordion-collapse collapse" data-bs-parent="#faqGeneral">
+                                <div class="accordion-body">
+                                    Life insurance provides a financial safety net for your loved ones if you pass away. It can replace lost income, pay off debts like mortgages, cover funeral expenses, and fund your children's education. If anyone depends on your income, life insurance is one of the most important financial decisions you can make.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gen2">
+                                    How much life insurance do I need?
+                                </button>
+                            </h2>
+                            <div id="gen2" class="accordion-collapse collapse" data-bs-parent="#faqGeneral">
+                                <div class="accordion-body">
+                                    A common rule of thumb is 10-15 times your annual income, but the right amount depends on your specific situation — your debts, income, number of dependents, and future goals. During our free consultation, I'll help you calculate the exact amount that makes sense for your family.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gen3">
+                                    When is the best time to get life insurance?
+                                </button>
+                            </h2>
+                            <div id="gen3" class="accordion-collapse collapse" data-bs-parent="#faqGeneral">
+                                <div class="accordion-body">
+                                    The best time is now. Life insurance premiums are based on your age and health at the time of application. The younger and healthier you are, the lower your rates will be. Waiting even a few years can significantly increase your premiums, and health changes can make coverage harder to obtain.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#gen4">
+                                    What states are you licensed in?
+                                </button>
+                            </h2>
+                            <div id="gen4" class="accordion-collapse collapse" data-bs-parent="#faqGeneral">
+                                <div class="accordion-body">
+                                    I am currently licensed in five states and growing. During our consultation, I can confirm whether I'm able to serve you in your state. If I'm not yet licensed in your area, I can often refer you to a trusted colleague in my network.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coverage Types -->
+                <div class="mb-5 reveal">
+                    <h3 class="text-white mb-4"><i class="fa-solid fa-shield-halved me-2" style="color: var(--primary-accent);"></i>Coverage Types</h3>
+                    <div class="accordion" id="faqCoverage">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cov1">
+                                    What's the difference between term and whole life insurance?
+                                </button>
+                            </h2>
+                            <div id="cov1" class="accordion-collapse collapse" data-bs-parent="#faqCoverage">
+                                <div class="accordion-body">
+                                    <strong>Term life</strong> provides coverage for a specific period (10, 20, or 30 years) and is the most affordable option. It's ideal for temporary needs like covering a mortgage or providing income replacement while your children are growing up.<br><br>
+                                    <strong>Whole life</strong> provides permanent coverage for your entire life and includes a cash value component that grows over time. It's more expensive but offers lifelong protection and a savings element. Many people benefit from a combination of both.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cov2">
+                                    What is an Indexed Universal Life (IUL) policy?
+                                </button>
+                            </h2>
+                            <div id="cov2" class="accordion-collapse collapse" data-bs-parent="#faqCoverage">
+                                <div class="accordion-body">
+                                    An IUL is a type of permanent life insurance that offers a death benefit along with a cash value component linked to a stock market index (like the S&P 500). Your cash value has the potential to grow when the market goes up, but it's protected with a 0% floor — meaning you won't lose money when the market drops. IULs are popular for supplemental retirement planning.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cov3">
+                                    What is final expense insurance?
+                                </button>
+                            </h2>
+                            <div id="cov3" class="accordion-collapse collapse" data-bs-parent="#faqCoverage">
+                                <div class="accordion-body">
+                                    Final expense insurance (also called burial insurance) is a smaller whole life policy designed to cover end-of-life costs like funeral expenses, medical bills, and outstanding debts. It typically has simplified underwriting (no medical exam) and is popular among seniors who want to ensure their family isn't burdened with these costs.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cov4">
+                                    What is mortgage protection insurance?
+                                </button>
+                            </h2>
+                            <div id="cov4" class="accordion-collapse collapse" data-bs-parent="#faqCoverage">
+                                <div class="accordion-body">
+                                    Mortgage protection insurance is designed to pay off your remaining mortgage balance if you pass away. This ensures your family can stay in their home without worrying about the mortgage payment. It's especially valuable for new homeowners and single-income families.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Process & Cost -->
+                <div class="mb-5 reveal">
+                    <h3 class="text-white mb-4"><i class="fa-solid fa-dollar-sign me-2" style="color: var(--primary-accent);"></i>Process & Cost</h3>
+                    <div class="accordion" id="faqProcess">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#proc1">
+                                    How much does life insurance cost?
+                                </button>
+                            </h2>
+                            <div id="proc1" class="accordion-collapse collapse" data-bs-parent="#faqProcess">
+                                <div class="accordion-body">
+                                    The cost varies based on your age, health, coverage amount, and type of policy. A healthy 30-year-old can often get a $500,000 term life policy for $25-40/month. Many people are surprised at how affordable it actually is. I compare rates from multiple carriers to find you the best value.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#proc2">
+                                    Do I need a medical exam?
+                                </button>
+                            </h2>
+                            <div id="proc2" class="accordion-collapse collapse" data-bs-parent="#faqProcess">
+                                <div class="accordion-body">
+                                    Not always. Many policies today offer accelerated underwriting that doesn't require a medical exam. Final expense policies almost never require one. For traditional term and whole life policies, an exam may be required for the best rates, but I also work with carriers that offer competitive no-exam options.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#proc3">
+                                    How long does the application process take?
+                                </button>
+                            </h2>
+                            <div id="proc3" class="accordion-collapse collapse" data-bs-parent="#faqProcess">
+                                <div class="accordion-body">
+                                    It depends on the type of policy. Many no-exam policies can be approved in as little as 24-48 hours. Policies that require a medical exam typically take 2-4 weeks. I streamline the process and handle all the paperwork, so your part is minimal.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#proc4">
+                                    Can I get coverage if I have health issues?
+                                </button>
+                            </h2>
+                            <div id="proc4" class="accordion-collapse collapse" data-bs-parent="#faqProcess">
+                                <div class="accordion-body">
+                                    Yes, in most cases. While health conditions can affect your rates, many carriers specialize in covering people with conditions like diabetes, high blood pressure, or a history of cancer. I work with a wide range of carriers to find the best option regardless of your health history. During our call, I can assess your situation and point you toward the right carriers.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#proc5">
+                                    Is the consultation really free?
+                                </button>
+                            </h2>
+                            <div id="proc5" class="accordion-collapse collapse" data-bs-parent="#faqProcess">
+                                <div class="accordion-body">
+                                    Absolutely. The consultation is 100% free with zero obligation. I'll answer your questions, help you understand your options, and provide a personalized recommendation. If you decide to move forward, I earn a commission from the insurance carrier — not from you. You never pay me directly.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Working With Me -->
+                <div class="reveal">
+                    <h3 class="text-white mb-4"><i class="fa-solid fa-handshake me-2" style="color: var(--primary-accent);"></i>Working With Mitch</h3>
+                    <div class="accordion" id="faqWorking">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work1">
+                                    How are you different from other insurance agents?
+                                </button>
+                            </h2>
+                            <div id="work1" class="accordion-collapse collapse" data-bs-parent="#faqWorking">
+                                <div class="accordion-body">
+                                    I'm an independent advisor, which means I'm not tied to any single insurance company. I can shop multiple top-rated carriers to find the best fit and rate for you. I also take a no-pressure, education-first approach. My goal is for you to feel informed and confident in your decision — whether that's today, next month, or next year.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work2">
+                                    Do you provide ongoing support after I get my policy?
+                                </button>
+                            </h2>
+                            <div id="work2" class="accordion-collapse collapse" data-bs-parent="#faqWorking">
+                                <div class="accordion-body">
+                                    Yes. I'm your advisor for life, not just during the sale. I'm available to answer questions, help with policy changes, conduct annual reviews, and assist with claims if needed. My clients have my direct line and I always respond promptly.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#work3">
+                                    Can I change or cancel my policy later?
+                                </button>
+                            </h2>
+                            <div id="work3" class="accordion-collapse collapse" data-bs-parent="#faqWorking">
+                                <div class="accordion-body">
+                                    Yes. Life insurance policies come with a free-look period (typically 10-30 days) where you can cancel for a full refund. After that, you can still cancel anytime, though refund terms vary by policy type. If your needs change, I can help you adjust your coverage accordingly.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="col-lg-4">
+                <div class="glass-panel p-4 mb-4 reveal reveal-delay-1" style="position: sticky; top: 100px;">
+                    <h5 class="text-white mb-3">Still Have Questions?</h5>
+                    <p class="text-muted small mb-4">Can't find the answer you're looking for? I'm happy to help personally.</p>
+                    <a href="booking.html" class="btn btn-primary rounded-pill w-100 mb-3">
+                        <i class="fa-regular fa-calendar me-2"></i>Book a Free Call
+                    </a>
+                    <a href="contact.html" class="btn btn-outline-light rounded-pill w-100">
+                        <i class="fa-solid fa-envelope me-2"></i>Send a Message
+                    </a>
+                    <div class="divider-text">or</div>
+                    <a href="mailto:mitch@vandusenlifeinsurance.com" class="text-center d-block text-muted small">
+                        <i class="fa-solid fa-envelope me-1"></i> mitch@vandusenlifeinsurance.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent); font-size: 1.5rem;"></i>
+                    <span class="footer-brand brand-font">Van Dusen Life Insurance</span>
+                </div>
+                <p class="small">Providing honest, personalized life insurance solutions for families across multiple states. Your family's protection is our priority.</p>
+                <div class="mt-3">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html">Book a Call</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-3">
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="services.html#term-life">Term Life Insurance</a></li>
+                    <li><a href="services.html#whole-life">Whole Life Insurance</a></li>
+                    <li><a href="services.html#iul">Indexed Universal Life</a></li>
+                    <li><a href="services.html#final-expense">Final Expense</a></li>
+                    <li><a href="services.html#mortgage-protection">Mortgage Protection</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3">
+                <h5>Resources</h5>
+                <ul>
+                    <li><a href="resources.html">Learning Center</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+                <h5 class="mt-4">Contact</h5>
+                <ul>
+                    <li><a href="mailto:mitch@vandusenlifeinsurance.com"><i class="fa-solid fa-envelope me-2"></i>mitch@vandusenlifeinsurance.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center">
+            <p class="small mb-0">&copy; 2026 Van Dusen Life Insurance. All rights reserved.</p>
+            <p class="small mb-0">Licensed life insurance advisor</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

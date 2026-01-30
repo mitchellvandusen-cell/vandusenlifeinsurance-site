@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Reviews | Van Dusen Life Insurance</title>
+    <meta name="description" content="Read real reviews from families we've helped protect. See why clients trust Mitch Van Dusen for their life insurance needs.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="index.html">
+            <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent);"></i>
+            <span class="brand-font">Van Dusen Life Insurance</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="services.html"><i class="fa-solid fa-list"></i> All Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html#term-life"><i class="fa-solid fa-clock"></i> Term Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#whole-life"><i class="fa-solid fa-infinity"></i> Whole Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#iul"><i class="fa-solid fa-chart-line"></i> Indexed Universal Life</a></li>
+                        <li><a class="dropdown-item" href="services.html#final-expense"><i class="fa-solid fa-heart"></i> Final Expense</a></li>
+                        <li><a class="dropdown-item" href="services.html#mortgage-protection"><i class="fa-solid fa-house-chimney"></i> Mortgage Protection</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="resources.html" role="button" data-bs-toggle="dropdown">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="resources.html"><i class="fa-solid fa-book-open"></i> Learning Center</a></li>
+                        <li><a class="dropdown-item" href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="booking.html" class="btn btn-primary rounded-pill px-4 btn-sm"><i class="fa-regular fa-calendar me-1"></i> Book Consultation</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active">Reviews</li>
+            </ol>
+        </nav>
+        <div class="d-flex flex-wrap justify-content-between align-items-end">
+            <div>
+                <h1 class="display-4 fw-bold text-white">Client Reviews</h1>
+                <p class="lead" style="color: var(--text-muted); max-width: 600px;">Real stories from real families. See why clients trust us with their life insurance needs.</p>
+            </div>
+            <button class="btn btn-primary rounded-pill px-4 mt-3 mt-md-0" data-bs-toggle="modal" data-bs-target="#reviewModal">
+                <i class="fa-solid fa-pen-nib me-2"></i>Leave a Review
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Review Stats -->
+<section class="py-4" style="background: var(--darker-bg); border-bottom: 1px solid var(--glass-border);">
+    <div class="container">
+        <div class="row align-items-center text-center">
+            <div class="col-md-4 py-2">
+                <div class="d-flex align-items-center justify-content-center gap-2">
+                    <span class="text-white fw-bold" style="font-size: 2rem;">5.0</span>
+                    <div class="text-start">
+                        <div style="color: #ffd700;">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <small class="text-muted">Overall Rating</small>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 py-2">
+                <span class="text-white fw-bold" style="font-size: 2rem;">100%</span>
+                <br><small class="text-muted">Would Recommend</small>
+            </div>
+            <div class="col-md-4 py-2">
+                <span class="text-white fw-bold" style="font-size: 2rem;">500+</span>
+                <br><small class="text-muted">Families Served</small>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reviews Grid -->
+<section class="section">
+    <div class="container">
+        <div id="reviews-container" class="reveal">
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"Mitch made the process simple and stress-free. He didn't try to upsell me, he just listened to what my family needed and found us the perfect policy."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Sarah T.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"As a young father himself, Mitch really understood our concerns. It felt like talking to a friend, not a salesman. He took his time and answered every question."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Mike R.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"Best decision I made. Great rates, but the service was even better. He answers his phone every single time I call."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Linda M.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"Honest, transparent, and quick. Mitch got us covered in less than 48 hours. I've already recommended him to three other families."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Robert G.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"I had been putting off getting life insurance for years because I thought it would be complicated. Mitch made it so easy. The whole process from call to coverage was seamless."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Jennifer K.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"Mitch helped my parents get final expense coverage when other agents wouldn't even return their calls. He genuinely cares about people, not just commissions."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">David P.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"We just bought our first home and Mitch set us up with mortgage protection insurance the same week. He explained everything clearly and found us an affordable rate."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Amanda & Chris W.</h6>
+                    <small class="text-muted">Verified Clients</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"What sets Mitch apart is his follow-up. Even after we got our policy, he checks in periodically to make sure our coverage still fits our needs. That's rare these days."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Marcus J.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="star-rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p class="text-light fst-italic">"I compared quotes from five different agents. Mitch not only had the best rate, but he was the only one who took the time to educate me on the differences between policies."</p>
+                <div class="mt-4">
+                    <h6 class="text-white mb-0">Patricia H.</h6>
+                    <small class="text-muted">Verified Client</small>
+                </div>
+            </div>
+
+        </div>
+        <p class="text-muted text-center mt-3 small" id="cycle-notice" style="display:none;">
+            <i class="fa-solid fa-arrows-left-right me-2"></i>Swipe to see more reviews
+        </p>
+    </div>
+</section>
+
+<!-- Review Modal -->
+<div class="modal fade" id="reviewModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content glass-panel border-0">
+            <div class="modal-header border-bottom border-secondary">
+                <h5 class="modal-title">Share Your Experience</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="reviewForm">
+                    <div class="mb-3 text-center">
+                        <label class="form-label mb-2">How was your experience?</label>
+                        <div class="rating-input">
+                            <input type="radio" name="rating" id="star5" value="5"><label for="star5" title="5 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" name="rating" id="star4" value="4"><label for="star4" title="4 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" name="rating" id="star3" value="3"><label for="star3" title="3 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" name="rating" id="star2" value="2"><label for="star2" title="2 stars"><i class="fa-solid fa-star"></i></label>
+                            <input type="radio" name="rating" id="star1" value="1"><label for="star1" title="1 star"><i class="fa-solid fa-star"></i></label>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="reviewName" placeholder="Your Name" required>
+                    </div>
+                    <div class="mb-3">
+                        <input type="text" class="form-control" id="reviewLocation" placeholder="City, State" required>
+                    </div>
+                    <div class="mb-3">
+                        <textarea class="form-control" id="reviewComment" rows="3" placeholder="What did you like about working with Mitch?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 rounded-pill">Submit Review</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CTA -->
+<section class="section section-dark">
+    <div class="container">
+        <div class="glass-panel p-5 text-center reveal">
+            <h2 class="text-white mb-3">Ready to Join Our Happy Clients?</h2>
+            <p class="text-muted mb-4 mx-auto" style="max-width: 600px;">Schedule a free consultation and see why families choose Van Dusen Life Insurance.</p>
+            <a href="booking.html" class="btn btn-primary btn-lg rounded-pill px-5">
+                <i class="fa-regular fa-calendar me-2"></i>Book a Free Call
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent); font-size: 1.5rem;"></i>
+                    <span class="footer-brand brand-font">Van Dusen Life Insurance</span>
+                </div>
+                <p class="small">Providing honest, personalized life insurance solutions for families across multiple states. Your family's protection is our priority.</p>
+                <div class="mt-3">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html">Book a Call</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-3">
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="services.html#term-life">Term Life Insurance</a></li>
+                    <li><a href="services.html#whole-life">Whole Life Insurance</a></li>
+                    <li><a href="services.html#iul">Indexed Universal Life</a></li>
+                    <li><a href="services.html#final-expense">Final Expense</a></li>
+                    <li><a href="services.html#mortgage-protection">Mortgage Protection</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3">
+                <h5>Resources</h5>
+                <ul>
+                    <li><a href="resources.html">Learning Center</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+                <h5 class="mt-4">Contact</h5>
+                <ul>
+                    <li><a href="mailto:mitch@vandusenlifeinsurance.com"><i class="fa-solid fa-envelope me-2"></i>mitch@vandusenlifeinsurance.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center">
+            <p class="small mb-0">&copy; 2026 Van Dusen Life Insurance. All rights reserved.</p>
+            <p class="small mb-0">Licensed life insurance advisor</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
