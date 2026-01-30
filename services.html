@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insurance Services | Van Dusen Life Insurance</title>
+    <meta name="description" content="Explore our full range of life insurance services — term life, whole life, IUL, final expense, mortgage protection, and more.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-white fw-bold d-flex align-items-center gap-2" href="index.html">
+            <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent);"></i>
+            <span class="brand-font">Van Dusen Life Insurance</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="services.html" role="button" data-bs-toggle="dropdown">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="services.html"><i class="fa-solid fa-list"></i> All Services</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="services.html#term-life"><i class="fa-solid fa-clock"></i> Term Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#whole-life"><i class="fa-solid fa-infinity"></i> Whole Life Insurance</a></li>
+                        <li><a class="dropdown-item" href="services.html#iul"><i class="fa-solid fa-chart-line"></i> Indexed Universal Life</a></li>
+                        <li><a class="dropdown-item" href="services.html#final-expense"><i class="fa-solid fa-heart"></i> Final Expense</a></li>
+                        <li><a class="dropdown-item" href="services.html#mortgage-protection"><i class="fa-solid fa-house-chimney"></i> Mortgage Protection</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="reviews.html">Reviews</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="resources.html" role="button" data-bs-toggle="dropdown">Resources</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="resources.html"><i class="fa-solid fa-book-open"></i> Learning Center</a></li>
+                        <li><a class="dropdown-item" href="faq.html"><i class="fa-solid fa-circle-question"></i> FAQ</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-2">
+                    <a href="booking.html" class="btn btn-primary rounded-pill px-4 btn-sm"><i class="fa-regular fa-calendar me-1"></i> Book Consultation</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Page Header -->
+<section class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active">Services</li>
+            </ol>
+        </nav>
+        <h1 class="display-4 fw-bold text-white">Our Insurance Services</h1>
+        <p class="lead" style="color: var(--text-muted); max-width: 600px;">Comprehensive life insurance solutions tailored to every stage of life. We compare top-rated carriers to find your best fit.</p>
+    </div>
+</section>
+
+<!-- Services Overview -->
+<section class="section">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <span class="section-label">What We Offer</span>
+            <h2 class="section-title text-white">Coverage for Every Need</h2>
+            <p class="section-subtitle mx-auto">Whether you're starting a family, buying a home, or planning for retirement — we have you covered.</p>
+        </div>
+
+        <!-- Term Life -->
+        <div id="term-life" class="row align-items-center gy-5 mb-5 pb-5" style="border-bottom: 1px solid var(--glass-border); scroll-margin-top: 100px;">
+            <div class="col-lg-6 reveal-left">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="icon-box" style="width:50px;height:50px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;color:var(--primary-accent);">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="text-white mb-0">Term Life Insurance</h3>
+                </div>
+                <p class="text-muted mb-3">Term life insurance provides a death benefit for a specific period — typically 10, 20, or 30 years. It's the most affordable type of life insurance, making it ideal for young families and income replacement.</p>
+                <h6 class="text-white mb-2">Best For:</h6>
+                <ul class="text-muted" style="list-style: none; padding: 0;">
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Young families needing maximum coverage at lowest cost</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Income replacement during working years</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Covering a mortgage or debt obligations</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Supplementing employer-provided coverage</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary rounded-pill px-4 mt-2">Get a Term Life Quote <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+            <div class="col-lg-5 offset-lg-1 reveal-right">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-3">Key Features</h5>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-dollar-sign mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Lowest Premiums</h6><small class="text-muted">Most affordable coverage available</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-sliders mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Flexible Terms</h6><small class="text-muted">Choose 10, 15, 20, 25, or 30-year terms</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-arrows-rotate mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Convertible</h6><small class="text-muted">Option to convert to permanent coverage later</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fa-solid fa-bolt mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Quick Approval</h6><small class="text-muted">Many policies approved in 24-48 hours</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Whole Life -->
+        <div id="whole-life" class="row align-items-center gy-5 mb-5 pb-5" style="border-bottom: 1px solid var(--glass-border); scroll-margin-top: 100px;">
+            <div class="col-lg-5 reveal-left order-lg-1">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-3">Key Features</h5>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-shield-halved mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Lifetime Coverage</h6><small class="text-muted">Protection that never expires</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-piggy-bank mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Cash Value Growth</h6><small class="text-muted">Guaranteed savings component built in</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-lock mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Fixed Premiums</h6><small class="text-muted">Your rate never increases</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fa-solid fa-hand-holding-dollar mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Borrow Against It</h6><small class="text-muted">Access your cash value when needed</small></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 offset-lg-1 reveal-right order-lg-2">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="icon-box" style="width:50px;height:50px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;color:var(--primary-accent);">
+                        <i class="fa-solid fa-infinity"></i>
+                    </div>
+                    <h3 class="text-white mb-0">Whole Life Insurance</h3>
+                </div>
+                <p class="text-muted mb-3">Whole life insurance provides permanent coverage for your entire life. It includes a guaranteed cash value component that grows over time and can be accessed during your lifetime.</p>
+                <h6 class="text-white mb-2">Best For:</h6>
+                <ul class="text-muted" style="list-style: none; padding: 0;">
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Those who want lifelong coverage with guaranteed growth</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Building a tax-advantaged savings vehicle</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Estate planning and wealth transfer</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>People who prefer predictable, fixed premiums</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary rounded-pill px-4 mt-2">Get a Whole Life Quote <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+
+        <!-- IUL -->
+        <div id="iul" class="row align-items-center gy-5 mb-5 pb-5" style="border-bottom: 1px solid var(--glass-border); scroll-margin-top: 100px;">
+            <div class="col-lg-6 reveal-left">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="icon-box" style="width:50px;height:50px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;color:var(--primary-accent);">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-white mb-0">Indexed Universal Life (IUL)</h3>
+                </div>
+                <p class="text-muted mb-3">IUL combines life insurance with a cash value component linked to a stock market index. It offers upside growth potential with downside protection — your cash value won't lose money when the market drops.</p>
+                <h6 class="text-white mb-2">Best For:</h6>
+                <ul class="text-muted" style="list-style: none; padding: 0;">
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Those seeking growth potential with downside protection</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Supplemental retirement income planning</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Tax-advantaged wealth accumulation</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Flexible premium and death benefit options</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary rounded-pill px-4 mt-2">Learn About IUL <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+            <div class="col-lg-5 offset-lg-1 reveal-right">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-3">Key Features</h5>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-chart-area mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Market-Linked Growth</h6><small class="text-muted">Cash value tied to S&P 500 or similar indexes</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-shield mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Floor Protection</h6><small class="text-muted">0% floor means you never lose from market drops</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-sliders mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Flexible Premiums</h6><small class="text-muted">Adjust contributions as your income changes</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fa-solid fa-vault mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Tax-Free Access</h6><small class="text-muted">Borrow against cash value tax-free</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Expense -->
+        <div id="final-expense" class="row align-items-center gy-5 mb-5 pb-5" style="border-bottom: 1px solid var(--glass-border); scroll-margin-top: 100px;">
+            <div class="col-lg-5 reveal-left order-lg-1">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-3">Key Features</h5>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-file-signature mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Simplified Application</h6><small class="text-muted">No medical exam required</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-bolt mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Fast Approval</h6><small class="text-muted">Coverage often same-day</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-dollar-sign mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Affordable Premiums</h6><small class="text-muted">Designed for fixed-income budgets</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fa-solid fa-infinity mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Permanent Coverage</h6><small class="text-muted">Never expires, fixed rate for life</small></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 offset-lg-1 reveal-right order-lg-2">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="icon-box" style="width:50px;height:50px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;color:var(--primary-accent);">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <h3 class="text-white mb-0">Final Expense Insurance</h3>
+                </div>
+                <p class="text-muted mb-3">Final expense insurance is designed to cover end-of-life costs like funeral services, medical bills, and other outstanding debts. It ensures your loved ones aren't left with a financial burden.</p>
+                <h6 class="text-white mb-2">Best For:</h6>
+                <ul class="text-muted" style="list-style: none; padding: 0;">
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Seniors who want to cover funeral and burial costs</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Those with health conditions who may not qualify elsewhere</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Leaving a small legacy for children or grandchildren</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Covering outstanding medical or credit card debt</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary rounded-pill px-4 mt-2">Get Final Expense Info <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+
+        <!-- Mortgage Protection -->
+        <div id="mortgage-protection" class="row align-items-center gy-5 mb-5 pb-5" style="border-bottom: 1px solid var(--glass-border); scroll-margin-top: 100px;">
+            <div class="col-lg-6 reveal-left">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="icon-box" style="width:50px;height:50px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;color:var(--primary-accent);">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="text-white mb-0">Mortgage Protection Insurance</h3>
+                </div>
+                <p class="text-muted mb-3">Mortgage protection insurance ensures your family can stay in their home if you pass away or become disabled. The death benefit is designed to pay off your remaining mortgage balance.</p>
+                <h6 class="text-white mb-2">Best For:</h6>
+                <ul class="text-muted" style="list-style: none; padding: 0;">
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>New homeowners wanting peace of mind</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Single-income households</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Families who rely on both incomes for the mortgage</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Anyone who wants their family to keep their home</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary rounded-pill px-4 mt-2">Protect Your Home <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+            <div class="col-lg-5 offset-lg-1 reveal-right">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-3">Key Features</h5>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-house mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Mortgage Payoff</h6><small class="text-muted">Benefit covers your remaining balance</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-wheelchair mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Disability Rider</h6><small class="text-muted">Options to cover disability too</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-arrow-down-wide-short mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Decreasing or Level</h6><small class="text-muted">Match your mortgage balance over time</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fa-solid fa-user-shield mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Family Protection</h6><small class="text-muted">Keep your family in their home</small></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Annuities -->
+        <div id="annuities" class="row align-items-center gy-5" style="scroll-margin-top: 100px;">
+            <div class="col-lg-5 reveal-left order-lg-1">
+                <div class="glass-panel p-4">
+                    <h5 class="text-white mb-3">Key Features</h5>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-calendar-check mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Guaranteed Income</h6><small class="text-muted">Predictable payments in retirement</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-shield-halved mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Principal Protection</h6><small class="text-muted">Your investment is protected</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3 mb-3">
+                        <i class="fa-solid fa-seedling mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Tax-Deferred Growth</h6><small class="text-muted">Grow your money without annual taxes</small></div>
+                    </div>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="fa-solid fa-arrows-left-right mt-1" style="color: var(--gold-accent);"></i>
+                        <div><h6 class="text-white mb-1">Multiple Options</h6><small class="text-muted">Fixed, indexed, and variable choices</small></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 offset-lg-1 reveal-right order-lg-2">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="icon-box" style="width:50px;height:50px;border-radius:12px;background:rgba(77,171,247,0.1);display:flex;align-items:center;justify-content:center;font-size:1.25rem;color:var(--primary-accent);">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                    <h3 class="text-white mb-0">Annuities & Retirement</h3>
+                </div>
+                <p class="text-muted mb-3">Annuities provide a guaranteed income stream in retirement. They protect your principal while offering tax-deferred growth, making them a solid addition to your retirement planning strategy.</p>
+                <h6 class="text-white mb-2">Best For:</h6>
+                <ul class="text-muted" style="list-style: none; padding: 0;">
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Those nearing retirement who want guaranteed income</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>People who have maxed out other retirement accounts</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Anyone seeking principal protection from market volatility</li>
+                    <li class="mb-2"><i class="fa-solid fa-check me-2" style="color: var(--primary-accent);"></i>Long-term tax-deferred savings goals</li>
+                </ul>
+                <a href="booking.html" class="btn btn-primary rounded-pill px-4 mt-2">Plan Your Retirement <i class="fa-solid fa-arrow-right ms-2"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Not Sure Which? -->
+<section class="section section-dark">
+    <div class="container">
+        <div class="glass-panel p-5 text-center reveal">
+            <i class="fa-solid fa-circle-question mb-3" style="font-size: 2.5rem; color: var(--primary-accent);"></i>
+            <h2 class="text-white mb-3">Not Sure Which Coverage is Right for You?</h2>
+            <p class="text-muted mb-4 mx-auto" style="max-width: 600px;">That's perfectly normal. Most people aren't sure which type of insurance fits their needs best. Let's have a free, no-pressure conversation and I'll walk you through your options.</p>
+            <a href="booking.html" class="btn btn-primary btn-lg rounded-pill px-5">
+                <i class="fa-regular fa-calendar me-2"></i>Book a Free Consultation
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-4">
+                <div class="d-flex align-items-center gap-2 mb-3">
+                    <i class="fa-solid fa-shield-halved" style="color: var(--primary-accent); font-size: 1.5rem;"></i>
+                    <span class="footer-brand brand-font">Van Dusen Life Insurance</span>
+                </div>
+                <p class="small">Providing honest, personalized life insurance solutions for families across multiple states. Your family's protection is our priority.</p>
+                <div class="mt-3">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <h5>Company</h5>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="booking.html">Book a Call</a></li>
+                </ul>
+            </div>
+            <div class="col-6 col-lg-3">
+                <h5>Services</h5>
+                <ul>
+                    <li><a href="services.html#term-life">Term Life Insurance</a></li>
+                    <li><a href="services.html#whole-life">Whole Life Insurance</a></li>
+                    <li><a href="services.html#iul">Indexed Universal Life</a></li>
+                    <li><a href="services.html#final-expense">Final Expense</a></li>
+                    <li><a href="services.html#mortgage-protection">Mortgage Protection</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-3">
+                <h5>Resources</h5>
+                <ul>
+                    <li><a href="resources.html">Learning Center</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+                <h5 class="mt-4">Contact</h5>
+                <ul>
+                    <li><a href="mailto:mitch@vandusenlifeinsurance.com"><i class="fa-solid fa-envelope me-2"></i>mitch@vandusenlifeinsurance.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="d-flex flex-wrap justify-content-between align-items-center">
+            <p class="small mb-0">&copy; 2026 Van Dusen Life Insurance. All rights reserved.</p>
+            <p class="small mb-0">Licensed life insurance advisor</p>
+        </div>
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
